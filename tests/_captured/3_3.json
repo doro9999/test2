@@ -1,0 +1,183 @@
+{
+ "id": "3_3",
+ "keep": "빵 상세에 재료와 이미지가 보인다.",
+ "quirks": [],
+ "value": {
+  "/breads/anadama-bread/": {
+   "글": [
+    "Anadama",
+    "It is not readily agreed exactly when or where the bread originated, except it existed before 1850 in Rockport, Massachusetts. It is thought to have come from the local fishing community, but it may have come through the Finnish community of local stonecutters.",
+    "Origin",
+    "United States (New England)",
+    "Type",
+    "Yeast bread"
+   ],
+   "이미지 설명": [
+    "Anadama_bread",
+    "Anadama_bread"
+   ],
+   "재료(저장된 값)": [],
+   "이미지 파일이 있나": true
+  },
+  "/breads/anpan/": {
+   "글": [
+    "Anpan",
+    "Anpan was first made in 1875, during the Meiji period, by a man called Yasubei Kimura, a samurai who lost his job with the rise of the conscript Imperial Army and the dissolution of the samurai as a social class.",
+    "Origin",
+    "Japan",
+    "Type",
+    "Sweet bun"
+   ],
+   "이미지 설명": [
+    "Bunanpankatori",
+    "Bunanpankatori"
+   ],
+   "재료(저장된 값)": [],
+   "이미지 파일이 있나": true
+  },
+  "/breads/appam-hoppers/": {
+   "글": [
+    "Appam",
+    "Appam is a type of pancake made with fermented rice batter and coconut milk. It is a common food in Kerala, Tamil Nadu and Sri Lanka. It is eaten most frequently for breakfast or dinner.",
+    "Origin",
+    "India (Kerala) Sri Lanka",
+    "Type",
+    "Varies widely"
+   ],
+   "이미지 설명": [
+    "Appam",
+    "Appam"
+   ],
+   "재료(저장된 값)": [],
+   "이미지 파일이 있나": true
+  },
+  "/breads/arepa/": {
+   "글": [
+    "Arepa",
+    "Arepa is a type of food made of ground maize dough or cooked flour prominent in the cuisine of Colombia and Venezuela.",
+    "Origin",
+    "South America (Northern)",
+    "Type",
+    "Cornbread"
+   ],
+   "이미지 설명": [
+    "Arepa",
+    "Arepa"
+   ],
+   "재료(저장된 값)": [],
+   "이미지 파일이 있나": true
+  },
+  "/breads/bagel/": {
+   "글": [
+    "Bagel",
+    "Though the origins of bagels are somewhat obscure, it is known that they were widely consumed in eastern European Jewish communities from the 17th century.",
+    "Origin",
+    "Polish/Ashkenazi Jewish",
+    "Type",
+    "Yeast bread"
+   ],
+   "이미지 설명": [
+    "Bagel",
+    "Bagel"
+   ],
+   "재료(저장된 값)": [],
+   "이미지 파일이 있나": true
+  },
+  "/breads/baguette-french-stick-french-bread/": {
+   "글": [
+    "Baguette",
+    "A baguette has a diameter of about 5 or 6 centimetres and a usual length of about 65 centimetres (26 in), although a baguette can be up to a metre (39 in) long.",
+    "Origin",
+    "France",
+    "Type",
+    "Yeast bread"
+   ],
+   "이미지 설명": [
+    "Baguette",
+    "Baguette"
+   ],
+   "재료(저장된 값)": [],
+   "이미지 파일이 있나": true
+  },
+  "/breads/bammy/": {
+   "글": [
+    "Bammy",
+    "Bammies, like wheat bread and tortillas, are served at any meal or consumed as a snack.",
+    "Origin",
+    "Jamaica",
+    "Type",
+    "Flatbread"
+   ],
+   "이미지 설명": [
+    "Bammies",
+    "Bammies"
+   ],
+   "재료(저장된 값)": [],
+   "이미지 파일이 있나": true
+  },
+  "/breads/bazin/": {
+   "글": [
+    "Bazin",
+    "When consumed, bazin may be \"crumpled and eaten with the fingers.\"",
+    "Origin",
+    "Libya",
+    "Type",
+    "Unleavened bread"
+   ],
+   "이미지 설명": [
+    "Bazin",
+    "Bazin"
+   ],
+   "재료(저장된 값)": [],
+   "이미지 파일이 있나": true
+  },
+  "/breads/bhakri/": {
+   "글": [
+    "Bhakri",
+    "Bhakri is a round flat unleavened bread often used in the cuisine of the state of mainly Maharashtra, but also in Gujarat.",
+    "Origin",
+    "India Pakistan",
+    "Type",
+    "Unleavened Flatbread"
+   ],
+   "이미지 설명": [
+    "Bhakri",
+    "Bhakri"
+   ],
+   "재료(저장된 값)": [],
+   "이미지 파일이 있나": true
+  },
+  "/breads/black-bread/": {
+   "글": [
+    "Black bread",
+    "Rye bread is a type of bread made with various proportions of flour from rye grain",
+    "Origin",
+    "Scandinavia",
+    "Type",
+    "Rye bread"
+   ],
+   "이미지 설명": [
+    "Rye Bread",
+    "Rye Bread"
+   ],
+   "재료(저장된 값)": [],
+   "이미지 파일이 있나": true
+  },
+  "/breads/bolani/": {
+   "글": [
+    "Bolani",
+    "Perakai is made for special occasions like birthday parties, engagement parties or holidays.",
+    "Origin",
+    "Afghanistan",
+    "Type",
+    "Flatbread"
+   ],
+   "이미지 설명": [
+    "Afghan Bolani",
+    "Afghan Bolani"
+   ],
+   "재료(저장된 값)": [],
+   "이미지 파일이 있나": true
+  }
+ }
+}

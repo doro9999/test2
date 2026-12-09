@@ -1,0 +1,167 @@
+{
+ "id": "5_2",
+ "keep": "검색어에 맞는 블로그 글 · 빵 · 매장이 결과에 나온다 (현재 DB 검색 백엔드, 세 모델을 따로 찾아 합침).",
+ "quirks": [
+  "종류 표시는 블로그 글 · 매장 말고는 전부 \"Bread\"로 나온다(원본 그대로)",
+  "결과 순서는 점수가 아니라 페이지 트리 순서다(원본 그대로)"
+ ],
+ "value": {
+  "london": {
+   "글": [
+    "Search results",
+    "No results found"
+   ],
+   "링크": [],
+   "탭 제목": "Wagtail demo bakery"
+  },
+  "circus": {
+   "글": [
+    "Search results",
+    "No results found"
+   ],
+   "링크": [],
+   "탭 제목": "Wagtail demo bakery"
+  },
+  "chocolate": {
+   "글": [
+    "Search results",
+    "You searched for “chocolate”",
+    "Location: Hof",
+    "Location: Reykjavik",
+    "Location: Vik",
+    "Location: Selfoss",
+    "Location: Höfn",
+    "Location: Akranes",
+    "Blog post: Desserts with Benefits"
+   ],
+   "링크": [
+    [
+     "Hof",
+     "/locations/new-york/"
+    ],
+    [
+     "Reykjavik",
+     "/locations/reykjavik/"
+    ],
+    [
+     "Vik",
+     "/locations/london/"
+    ],
+    [
+     "Selfoss",
+     "/locations/wellington/"
+    ],
+    [
+     "Höfn",
+     "/locations/hofn/"
+    ],
+    [
+     "Akranes",
+     "/locations/akranes/"
+    ],
+    [
+     "Desserts with Benefits",
+     "/blog/desserts-benefits/"
+    ]
+   ],
+   "탭 제목": "Wagtail demo bakery"
+  },
+  "bread": {
+   "글": [
+    "Search results",
+    "You searched for “bread”",
+    "Bread Bagel",
+    "Bread Black bread",
+    "Blog post: Bread and Circuses",
+    "Blog post: The Great Icelandic Baking Show",
+    "Blog post: The Joy of (Baking) Soda",
+    "Blog post: The Greatest Thing Since Sliced Bread"
+   ],
+   "링크": [
+    [
+     "Bagel",
+     "/breads/bagel/"
+    ],
+    [
+     "Black bread",
+     "/breads/black-bread/"
+    ],
+    [
+     "Bread and Circuses",
+     "/blog/bread-circuses/"
+    ],
+    [
+     "The Great Icelandic Baking Show",
+     "/blog/icelandic-baking/"
+    ],
+    [
+     "The Joy of (Baking) Soda",
+     "/blog/joy-baking-soda/"
+    ],
+    [
+     "The Greatest Thing Since Sliced Bread",
+     "/blog/sliced-bread/"
+    ]
+   ],
+   "탭 제목": "Wagtail demo bakery"
+  },
+  "Icelandic": {
+   "글": [
+    "Search results",
+    "You searched for “Icelandic”",
+    "Blog post: The Great Icelandic Baking Show"
+   ],
+   "링크": [
+    [
+     "The Great Icelandic Baking Show",
+     "/blog/icelandic-baking/"
+    ]
+   ],
+   "탭 제목": "Wagtail demo bakery"
+  },
+  "yeast": {
+   "글": [
+    "Search results",
+    "You searched for “yeast”",
+    "Blog post: Tracking Wild Yeast"
+   ],
+   "링크": [
+    [
+     "Tracking Wild Yeast",
+     "/blog/wild-yeast/"
+    ]
+   ],
+   "탭 제목": "Wagtail demo bakery"
+  },
+  "reykjavik": {
+   "글": [
+    "Search results",
+    "You searched for “reykjavik”",
+    "Location: Reykjavik"
+   ],
+   "링크": [
+    [
+     "Reykjavik",
+     "/locations/reykjavik/"
+    ]
+   ],
+   "탭 제목": "Wagtail demo bakery"
+  },
+  "wagtail": {
+   "글": [
+    "Search results",
+    "No results found"
+   ],
+   "링크": [],
+   "탭 제목": "Wagtail demo bakery"
+  },
+  "no-such-word-zzz": {
+   "글": [
+    "Search results",
+    "No results found"
+   ],
+   "링크": [],
+   "탭 제목": "Wagtail demo bakery"
+  }
+ }
+}

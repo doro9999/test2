@@ -1,0 +1,135 @@
+{
+ "id": "4_1",
+ "keep": "매장 목록과 상세가 열린다.",
+ "quirks": [],
+ "value": {
+  "목록": {
+   "글": [
+    "Locations",
+    "You can find our fine bakeries in friendly cities all over the world.",
+    "Akranes",
+    "Skagabraut 43, 300 Akranes, Iceland",
+    "Map",
+    "Hof",
+    "Hof 2, Lækjarhús, 785 Öræfi, Iceland",
+    "Map",
+    "Höfn",
+    "Hafnarbraut, 780 Höfn í Hornafirði, Iceland",
+    "Map",
+    "Reykjavik",
+    "Laugavegur 36, 101 Reykjavík, Iceland",
+    "Map",
+    "Selfoss",
+    "Eyravegur, 800 Selfoss, Iceland",
+    "Map",
+    "Vik",
+    "Klettsvegi 1, 870 Vík, Iceland",
+    "Map"
+   ],
+   "링크": [
+    [
+     "Akranes",
+     "/locations/akranes/"
+    ],
+    [
+     "Map",
+     "https://google.com/maps/?q=64.3214253,-22.0674947"
+    ],
+    [
+     "Hof",
+     "/locations/new-york/"
+    ],
+    [
+     "Map",
+     "https://google.com/maps/?q=63.9095213,-16.7093877"
+    ],
+    [
+     "Höfn",
+     "/locations/hofn/"
+    ],
+    [
+     "Map",
+     "https://google.com/maps/?q=64.2518583,-15.2037097"
+    ],
+    [
+     "Reykjavik",
+     "/locations/reykjavik/"
+    ],
+    [
+     "Map",
+     "https://google.com/maps/?q=64.144018, -21.950953"
+    ],
+    [
+     "Selfoss",
+     "/locations/wellington/"
+    ],
+    [
+     "Map",
+     "https://google.com/maps/?q=63.9375899, -21.0419085"
+    ],
+    [
+     "Vik",
+     "/locations/london/"
+    ],
+    [
+     "Map",
+     "https://google.com/maps/?q=63.419061,-19.0064982"
+    ]
+   ]
+  },
+  "/locations/akranes/": [
+   200,
+   "Wagtail demo bakery Akranes",
+   [
+    "Akranes",
+    "This location is currently open",
+    "Ice cream pie tiramisu carrot cake pie macaroon brownie wafer. Cupcake cookie cotton candy jelly-o macaroon tootsie roll ice cream. Biscuit caramels apple pie. Marshmallow lollipop gingerbread chocolate powder ice cream tootsie roll."
+   ]
+  ],
+  "/locations/hofn/": [
+   200,
+   "Wagtail demo bakery Höfn",
+   [
+    "Höfn",
+    "This location is currently open",
+    "Ice cream pie tiramisu carrot cake pie macaroon brownie wafer. Cupcake cookie cotton candy jelly-o macaroon tootsie roll ice cream. Biscuit caramels apple pie. Marshmallow lollipop gingerbread chocolate powder ice cream tootsie roll."
+   ]
+  ],
+  "/locations/london/": [
+   200,
+   "Wagtail demo bakery Vik",
+   [
+    "Vik",
+    "This location is currently open",
+    "Chocolate bar tiramisu toffee. Topping pie powder candy canes jujubes liquorice. Apple pie muffin marshmallow tiramisu powder cotton candy topping. Apple pie tiramisu marshmallow sesame snaps."
+   ]
+  ],
+  "/locations/new-york/": [
+   200,
+   "Wagtail demo bakery Hof",
+   [
+    "Hof",
+    "This location is currently open",
+    "Pie gingerbread cake caramels chocolate cake tiramisu wafer. Gummi bears chupa chups chocolate. Topping chupa chups bonbon cake pie caramels. Pie gingerbread cake caramels chocolate cake tiramisu wafer."
+   ]
+  ],
+  "/locations/reykjavik/": [
+   200,
+   "Wagtail demo bakery Reykjavik",
+   [
+    "Reykjavik",
+    "This location is currently open",
+    "Ice cream pie tiramisu carrot cake pie macaroon brownie wafer. Cupcake cookie cotton candy jelly-o macaroon tootsie roll ice cream. Biscuit caramels apple pie. Marshmallow lollipop gingerbread chocolate powder ice cream tootsie roll."
+   ]
+  ],
+  "/locations/wellington/": [
+   200,
+   "Wagtail demo bakery Selfoss",
+   [
+    "Selfoss",
+    "This location is currently open",
+    "Gummies dessert cake pastry jujubes cotton candy apple pie chocolate bar muffin. Bonbon soufflé icing brownie cheesecake candy canes. Sesame snaps chocolate pudding soufflé powder pastry pastry jelly beans. Chocolate cake caramels gingerbread bear claw gingerbread jelly-o."
+   ]
+  ]
+ }
+}

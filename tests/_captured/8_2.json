@@ -1,0 +1,452 @@
+{
+ "id": "8_2",
+ "keep": "이미지 레코드와 `media/` 안의 원본 파일이 그대로고, 화면에서 이미지가 보인다. 렌디션(썸네일)이 다시 만들어져도 문제없다.",
+ "quirks": [],
+ "value": {
+  "이미지 수": 37,
+  "이미지": [
+   [
+    8,
+    "Roberta Johnson",
+    "original_images/roberta_johnson.jpeg",
+    300,
+    282,
+    "Other"
+   ],
+   [
+    9,
+    "Breads 1",
+    "original_images/breads1.jpg",
+    1080,
+    831,
+    "Bakeries"
+   ],
+   [
+    10,
+    "Breads 2",
+    "original_images/breads2.jpg",
+    1080,
+    1151,
+    "Bakeries"
+   ],
+   [
+    11,
+    "Breads 3",
+    "original_images/breads3.jpg",
+    1080,
+    1080,
+    "Bakeries"
+   ],
+   [
+    12,
+    "Breads 4",
+    "original_images/breads4.jpg",
+    1080,
+    1240,
+    "Bakeries"
+   ],
+   [
+    14,
+    "Breads 5",
+    "original_images/bread5.jpg",
+    800,
+    600,
+    "Bakeries"
+   ],
+   [
+    15,
+    "Breads 6",
+    "original_images/bread6.jpg",
+    1008,
+    756,
+    "Bakeries"
+   ],
+   [
+    21,
+    "Yeast",
+    "original_images/yeast.jpg",
+    1024,
+    682,
+    "Bakeries"
+   ],
+   [
+    22,
+    "Bedouins",
+    "original_images/Bedouins_making_bread.jpg",
+    1000,
+    669,
+    "Bakeries"
+   ],
+   [
+    23,
+    "Ølandshvedebrød",
+    "original_images/Olandshvedebrod_6082070226.jpg",
+    1000,
+    664,
+    "Bakeries"
+   ],
+   [
+    24,
+    "Soda Bread",
+    "original_images/soda_bread.jpg",
+    733,
+    481,
+    "Bakeries"
+   ],
+   [
+    25,
+    "Sandwich Bread",
+    "original_images/sliced.jpg",
+    1024,
+    677,
+    "Bakeries"
+   ],
+   [
+    26,
+    "Anadama_bread",
+    "original_images/Anadama_bread_1.jpg",
+    1200,
+    800,
+    "BreadPage Images"
+   ],
+   [
+    28,
+    "Appam",
+    "original_images/Appam_served_with_Coconut_Milk_in_Tamil_Nadu.JPG",
+    1200,
+    541,
+    "BreadPage Images"
+   ],
+   [
+    29,
+    "Arepa",
+    "original_images/Arepa_asada.JPG",
+    1200,
+    900,
+    "BreadPage Images"
+   ],
+   [
+    30,
+    "Bagel",
+    "original_images/Bagel.jpg",
+    1200,
+    1038,
+    "BreadPage Images"
+   ],
+   [
+    31,
+    "Baguette",
+    "original_images/Baguette_de_pain_WikiCheese_Lausanne.jpg",
+    1200,
+    583,
+    "BreadPage Images"
+   ],
+   [
+    32,
+    "Bammies",
+    "original_images/Bammies.jpg",
+    1200,
+    1078,
+    "BreadPage Images"
+   ],
+   [
+    33,
+    "Bazin",
+    "original_images/Bazin.jpg",
+    1200,
+    900,
+    "BreadPage Images"
+   ],
+   [
+    34,
+    "Bunanpankatori",
+    "original_images/Bean-jam-bunanpankatori-cityjapan.JPG",
+    800,
+    640,
+    "BreadPage Images"
+   ],
+   [
+    35,
+    "Belgian Waffle",
+    "original_images/Belgische_waffeln.jpg",
+    1200,
+    910,
+    "BreadPage Images"
+   ],
+   [
+    36,
+    "Afghan Bolani",
+    "original_images/Bolani_Afghan_bread_01.jpg",
+    1280,
+    960,
+    "BreadPage Images"
+   ],
+   [
+    37,
+    "Misc Breads",
+    "original_images/Breads_1.jpg",
+    1200,
+    796,
+    "BreadPage Images"
+   ],
+   [
+    39,
+    "Rye Bread",
+    "original_images/Sourdough_rye_with_walnuts.jpg",
+    1200,
+    773,
+    "BreadPage Images"
+   ],
+   [
+    40,
+    "Bhakri",
+    "original_images/Bhakri_1.jpg",
+    1200,
+    900,
+    "BreadPage Images"
+   ],
+   [
+    41,
+    "Sprint Crew",
+    "original_images/sprint_crew.jpg",
+    1000,
+    750,
+    "Other"
+   ],
+   [
+    42,
+    "Baking Soda",
+    "original_images/bakingsoda.jpg",
+    1024,
+    678,
+    "Other"
+   ],
+   [
+    43,
+    "Boston Cream Pie",
+    "original_images/bostoncream.jpg",
+    1024,
+    683,
+    "Other"
+   ],
+   [
+    44,
+    "Image by Ævar Guðmundsson",
+    "original_images/aevar-gudmundsson-selfoss.jpg",
+    1400,
+    932,
+    "Root"
+   ],
+   [
+    45,
+    "Image by Sverrir Thorolfsson",
+    "original_images/reykjavik-sverrir-thorolfsson.jpg",
+    992,
+    971,
+    "Root"
+   ],
+   [
+    46,
+    "Glacier descending near Hof",
+    "original_images/hof-cornell-university-filter.jpg",
+    1200,
+    948,
+    "Root"
+   ],
+   [
+    47,
+    "Old buildings above Vik",
+    "original_images/vik.jpg",
+    1400,
+    981,
+    "Root"
+   ],
+   [
+    48,
+    "Höfn from above",
+    "original_images/Hofn.jpg",
+    1200,
+    800,
+    "Root"
+   ],
+   [
+    49,
+    "Akranes",
+    "original_images/Akranes.jpg",
+    1200,
+    800,
+    "Root"
+   ],
+   [
+    51,
+    "Muddy Waters",
+    "original_images/muddy_waters_hUPkmSW.jpg",
+    611,
+    672,
+    "Other"
+   ],
+   [
+    52,
+    "Olivia Ava",
+    "original_images/olivia_ava.jpeg",
+    300,
+    294,
+    "Other"
+   ],
+   [
+    53,
+    "Lightnin' Hopkins",
+    "original_images/lightnin_hopkins.jpg",
+    150,
+    162,
+    "Other"
+   ]
+  ],
+  "원본 파일이 있는 이미지 수": 37,
+  "렌디션 크기(fill-300x200)": [
+   [
+    8,
+    [
+     300,
+     200,
+     true
+    ]
+   ],
+   [
+    9,
+    [
+     300,
+     200,
+     true
+    ]
+   ],
+   [
+    10,
+    [
+     300,
+     200,
+     true
+    ]
+   ],
+   [
+    11,
+    [
+     300,
+     200,
+     true
+    ]
+   ],
+   [
+    12,
+    [
+     300,
+     200,
+     true
+    ]
+   ],
+   [
+    14,
+    [
+     300,
+     200,
+     true
+    ]
+   ]
+  ],
+  "화면의 이미지": {
+   "/": {
+    "이미지 설명": [
+     "Misc Breads",
+     "Anadama_bread",
+     "Bunanpankatori",
+     "Appam",
+     "Arepa",
+     "Glacier descending near Hof",
+     "Image by Sverrir Thorolfsson",
+     "Old buildings above Vik",
+     "Yeast",
+     "Bedouins",
+     "Ølandshvedebrød",
+     "Baking Soda",
+     "Sandwich Bread",
+     "Boston Cream Pie"
+    ],
+    "파일이 있는 이미지 수": 14
+   },
+   "/breads/": {
+    "이미지 설명": [
+     "Afghan Bolani",
+     "Rye Bread",
+     "Bhakri",
+     "Bazin",
+     "Bammies",
+     "Baguette",
+     "Bagel",
+     "Arepa",
+     "Appam",
+     "Bunanpankatori",
+     "Anadama_bread"
+    ],
+    "파일이 있는 이미지 수": 11
+   },
+   "/blog/": {
+    "이미지 설명": [
+     "Ølandshvedebrød",
+     "Boston Cream Pie",
+     "Bedouins",
+     "Baking Soda",
+     "Sandwich Bread",
+     "Yeast"
+    ],
+    "파일이 있는 이미지 수": 6
+   },
+   "/locations/": {
+    "이미지 설명": [
+     "Akranes",
+     "Glacier descending near Hof",
+     "Höfn from above",
+     "Image by Sverrir Thorolfsson",
+     "Image by Ævar Guðmundsson",
+     "Old buildings above Vik"
+    ],
+    "파일이 있는 이미지 수": 6
+   },
+   "/gallery/": {
+    "이미지 설명": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "파일이 있는 이미지 수": 11
+   },
+   "/breads/anpan/": {
+    "이미지 설명": [
+     "Bunanpankatori",
+     "Bunanpankatori"
+    ],
+    "파일이 있는 이미지 수": 2
+   },
+   "/blog/wild-yeast/": {
+    "이미지 설명": [
+     "Roberta Johnson",
+     "Rye Bread"
+    ],
+    "파일이 있는 이미지 수": 2
+   },
+   "/about/": {
+    "이미지 설명": [
+     "Sprint Crew"
+    ],
+    "파일이 있는 이미지 수": 1
+   }
+  }
+ }
+}

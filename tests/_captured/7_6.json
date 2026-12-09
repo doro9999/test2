@@ -1,0 +1,296 @@
+{
+ "id": "7_6",
+ "keep": "이 프로젝트에는 `api_fields`를 쓴 모델이 없어 노출 필드는 Wagtail 기본값이다. 새 버전에서 기본값이 바뀌어 키가 늘거나 줄지 않는지 반드시 비교한다.",
+ "quirks": [],
+ "value": {
+  "목록 항목의 키": [
+   [
+    "id",
+    "meta",
+    "title"
+   ]
+  ],
+  "목록 meta 의 키": [
+   [
+    "detail_url",
+    "first_published_at",
+    "html_url",
+    "locale",
+    "slug",
+    "type"
+   ]
+  ],
+  "상세의 키(페이지 종류별)": {
+   "base.FormPage": [
+    [
+     [
+      "id",
+      "meta",
+      "title"
+     ],
+     [
+      "alias_of",
+      "detail_url",
+      "first_published_at",
+      "html_url",
+      "locale",
+      "parent",
+      "search_description",
+      "seo_title",
+      "show_in_menus",
+      "slug",
+      "type"
+     ]
+    ]
+   ],
+   "base.GalleryPage": [
+    [
+     [
+      "id",
+      "meta",
+      "title"
+     ],
+     [
+      "alias_of",
+      "detail_url",
+      "first_published_at",
+      "html_url",
+      "locale",
+      "parent",
+      "search_description",
+      "seo_title",
+      "show_in_menus",
+      "slug",
+      "type"
+     ]
+    ]
+   ],
+   "base.HomePage": [
+    [
+     [
+      "id",
+      "meta",
+      "title"
+     ],
+     [
+      "alias_of",
+      "detail_url",
+      "first_published_at",
+      "html_url",
+      "locale",
+      "parent",
+      "search_description",
+      "seo_title",
+      "show_in_menus",
+      "slug",
+      "type"
+     ]
+    ]
+   ],
+   "base.StandardPage": [
+    [
+     [
+      "id",
+      "meta",
+      "title"
+     ],
+     [
+      "alias_of",
+      "detail_url",
+      "first_published_at",
+      "html_url",
+      "locale",
+      "parent",
+      "search_description",
+      "seo_title",
+      "show_in_menus",
+      "slug",
+      "type"
+     ]
+    ]
+   ],
+   "blog.BlogIndexPage": [
+    [
+     [
+      "id",
+      "meta",
+      "title"
+     ],
+     [
+      "alias_of",
+      "detail_url",
+      "first_published_at",
+      "html_url",
+      "locale",
+      "parent",
+      "search_description",
+      "seo_title",
+      "show_in_menus",
+      "slug",
+      "type"
+     ]
+    ]
+   ],
+   "blog.BlogPage": [
+    [
+     [
+      "id",
+      "meta",
+      "title"
+     ],
+     [
+      "alias_of",
+      "detail_url",
+      "first_published_at",
+      "html_url",
+      "locale",
+      "parent",
+      "search_description",
+      "seo_title",
+      "show_in_menus",
+      "slug",
+      "type"
+     ]
+    ]
+   ],
+   "breads.BreadPage": [
+    [
+     [
+      "id",
+      "meta",
+      "title"
+     ],
+     [
+      "alias_of",
+      "detail_url",
+      "first_published_at",
+      "html_url",
+      "locale",
+      "parent",
+      "search_description",
+      "seo_title",
+      "show_in_menus",
+      "slug",
+      "type"
+     ]
+    ]
+   ],
+   "breads.BreadsIndexPage": [
+    [
+     [
+      "id",
+      "meta",
+      "title"
+     ],
+     [
+      "alias_of",
+      "detail_url",
+      "first_published_at",
+      "html_url",
+      "locale",
+      "parent",
+      "search_description",
+      "seo_title",
+      "show_in_menus",
+      "slug",
+      "type"
+     ]
+    ]
+   ],
+   "locations.LocationPage": [
+    [
+     [
+      "id",
+      "meta",
+      "title"
+     ],
+     [
+      "alias_of",
+      "detail_url",
+      "first_published_at",
+      "html_url",
+      "locale",
+      "parent",
+      "search_description",
+      "seo_title",
+      "show_in_menus",
+      "slug",
+      "type"
+     ]
+    ]
+   ],
+   "locations.LocationsIndexPage": [
+    [
+     [
+      "id",
+      "meta",
+      "title"
+     ],
+     [
+      "alias_of",
+      "detail_url",
+      "first_published_at",
+      "html_url",
+      "locale",
+      "parent",
+      "search_description",
+      "seo_title",
+      "show_in_menus",
+      "slug",
+      "type"
+     ]
+    ]
+   ]
+  },
+  "fields=* 로 요청한 키(종류별)": {
+   "blog.BlogPage": [
+    "id",
+    "meta",
+    "title"
+   ],
+   "breads.BreadPage": [
+    "id",
+    "meta",
+    "title"
+   ],
+   "locations.LocationPage": [
+    "id",
+    "meta",
+    "title"
+   ],
+   "base.HomePage": [
+    "id",
+    "meta",
+    "title"
+   ],
+   "base.FormPage": [
+    "id",
+    "meta",
+    "title"
+   ],
+   "base.StandardPage": [
+    "id",
+    "meta",
+    "title"
+   ],
+   "base.GalleryPage": [
+    "id",
+    "meta",
+    "title"
+   ]
+  },
+  "images fields=*": [
+   "height",
+   "id",
+   "meta",
+   "title",
+   "width"
+  ],
+  "documents fields=*": {
+   "meta": {
+    "total_count": 0
+   },
+   "items": []
+  }
+ }
+}

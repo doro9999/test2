@@ -1,0 +1,104 @@
+{
+ "id": "5_3",
+ "keep": "결과는 10개씩 페이지로 나뉘고 잘못된 `page` 값은 안전하게 처리된다.",
+ "quirks": [
+  "결과 화면에 페이지 이동 링크가 없다. `?page=`를 직접 써야 한다(원본 그대로)"
+ ],
+ "value": {
+  "(page 없음)": [
+   200,
+   [
+    "Bread Pagination loaf 01",
+    "Bread Pagination loaf 02",
+    "Bread Pagination loaf 03",
+    "Bread Pagination loaf 04",
+    "Bread Pagination loaf 05",
+    "Bread Pagination loaf 06",
+    "Bread Pagination loaf 07",
+    "Bread Pagination loaf 08",
+    "Bread Pagination loaf 09",
+    "Bread Pagination loaf 10"
+   ]
+  ],
+  "&page=1": [
+   200,
+   [
+    "Bread Pagination loaf 01",
+    "Bread Pagination loaf 02",
+    "Bread Pagination loaf 03",
+    "Bread Pagination loaf 04",
+    "Bread Pagination loaf 05",
+    "Bread Pagination loaf 06",
+    "Bread Pagination loaf 07",
+    "Bread Pagination loaf 08",
+    "Bread Pagination loaf 09",
+    "Bread Pagination loaf 10"
+   ]
+  ],
+  "&page=2": [
+   200,
+   [
+    "Bread Pagination loaf 11",
+    "Bread Pagination loaf 12"
+   ]
+  ],
+  "&page=3": [
+   200,
+   [
+    "Bread Pagination loaf 11",
+    "Bread Pagination loaf 12"
+   ]
+  ],
+  "&page=0": [
+   200,
+   [
+    "Bread Pagination loaf 11",
+    "Bread Pagination loaf 12"
+   ]
+  ],
+  "&page=-1": [
+   200,
+   [
+    "Bread Pagination loaf 11",
+    "Bread Pagination loaf 12"
+   ]
+  ],
+  "&page=abc": [
+   200,
+   [
+    "Bread Pagination loaf 01",
+    "Bread Pagination loaf 02",
+    "Bread Pagination loaf 03",
+    "Bread Pagination loaf 04",
+    "Bread Pagination loaf 05",
+    "Bread Pagination loaf 06",
+    "Bread Pagination loaf 07",
+    "Bread Pagination loaf 08",
+    "Bread Pagination loaf 09",
+    "Bread Pagination loaf 10"
+   ]
+  ],
+  "&page=": [
+   200,
+   [
+    "Bread Pagination loaf 01",
+    "Bread Pagination loaf 02",
+    "Bread Pagination loaf 03",
+    "Bread Pagination loaf 04",
+    "Bread Pagination loaf 05",
+    "Bread Pagination loaf 06",
+    "Bread Pagination loaf 07",
+    "Bread Pagination loaf 08",
+    "Bread Pagination loaf 09",
+    "Bread Pagination loaf 10"
+   ]
+  ],
+  "&page=99999999999999999999": [
+   200,
+   [
+    "Bread Pagination loaf 11",
+    "Bread Pagination loaf 12"
+   ]
+  ]
+ }
+}

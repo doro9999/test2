@@ -1,0 +1,116 @@
+{
+ "id": "6_1",
+ "keep": "문의 페이지(`FormPage`)에 정해진 입력 칸이 나온다.",
+ "quirks": [],
+ "value": {
+  "글": [
+   "Contact Us",
+   "We'd love to hear from you! Drop us a line to let us know what you liked or didn't like about your recent store visit, or if you have comments or questions about this site.",
+   "This form is for demo purposes only - email goes nowhere. Developers: Edit the \"To Address\" field in the Form object in the Wagtail admin, and see the Email notes in the project readme to make your instance send live email.",
+   "Subject",
+   "*",
+   "Your Name",
+   "*",
+   "Your Email",
+   "*",
+   "Purpose",
+   "*",
+   "Comment",
+   "Question",
+   "Feedback",
+   "Body",
+   "*",
+   "What's on your mind?"
+  ],
+  "입력 칸(태그·종류·이름)": [
+   [
+    "input",
+    "text",
+    "subject"
+   ],
+   [
+    "input",
+    "text",
+    "your_name"
+   ],
+   [
+    "input",
+    "email",
+    "your_email"
+   ],
+   [
+    "select",
+    null,
+    "purpose"
+   ],
+   [
+    "textarea",
+    null,
+    "body"
+   ],
+   [
+    "input",
+    "submit",
+    null
+   ]
+  ],
+  "칸 이름표": [
+   "Subject",
+   "Your Name",
+   "Your Email",
+   "Purpose",
+   "Body"
+  ],
+  "필수 표시(*)": [
+   [
+    "Subject",
+    true,
+    "true"
+   ],
+   [
+    "Your Name",
+    true,
+    "true"
+   ],
+   [
+    "Your Email",
+    true,
+    "true"
+   ],
+   [
+    "Purpose",
+    true,
+    "true"
+   ],
+   [
+    "Body",
+    true,
+    "true"
+   ]
+  ],
+  "Purpose 선택지": [
+   [
+    "Comment",
+    "Comment"
+   ],
+   [
+    "Question",
+    "Question"
+   ],
+   [
+    "Feedback",
+    "Feedback"
+   ]
+  ],
+  "보내기 단추": [
+   [
+    "submit",
+    null
+   ]
+  ],
+  "보내는 곳": [
+   "/contact-us/",
+   "POST"
+  ]
+ }
+}

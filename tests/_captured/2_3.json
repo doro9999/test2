@@ -1,0 +1,125 @@
+{
+ "id": "2_3",
+ "keep": "태그를 누르면 `<블로그주소>/tags/<slug>/`로 가서 그 태그가 달린 글만 남고 \"Viewing all blog posts by …\" 문구가 나온다.",
+ "quirks": [
+  "태그 화면에는 태그 목록이 안 나온다(템플릿에 `page`가 안 넘어간다) — 원본 그대로"
+ ],
+ "value": {
+  "baking": {
+   "제목 문구": [
+    "Viewing all blog posts by baking"
+   ],
+   "글(정렬해서)": [
+    "The Greatest Thing Since Sliced Bread"
+   ],
+   "글 링크": [
+    "/blog/sliced-bread/"
+   ],
+   "태그 목록이 보이나": false
+  },
+  "dessert": {
+   "제목 문구": [
+    "Viewing all blog posts by dessert"
+   ],
+   "글(정렬해서)": [
+    "Desserts with Benefits"
+   ],
+   "글 링크": [
+    "/blog/desserts-benefits/"
+   ],
+   "태그 목록이 보이나": false
+  },
+  "fermentation": {
+   "제목 문구": [
+    "Viewing all blog posts by fermentation"
+   ],
+   "글(정렬해서)": [
+    "The Great Icelandic Baking Show",
+    "Tracking Wild Yeast"
+   ],
+   "글 링크": [
+    "/blog/icelandic-baking/",
+    "/blog/wild-yeast/"
+   ],
+   "태그 목록이 보이나": false
+  },
+  "fire": {
+   "제목 문구": [
+    "Viewing all blog posts by fire"
+   ],
+   "글(정렬해서)": [
+    "Bread and Circuses"
+   ],
+   "글 링크": [
+    "/blog/bread-circuses/"
+   ],
+   "태그 목록이 보이나": false
+  },
+  "grain": {
+   "제목 문구": [
+    "Viewing all blog posts by grain"
+   ],
+   "글(정렬해서)": [
+    "The Great Icelandic Baking Show",
+    "The Joy of (Baking) Soda"
+   ],
+   "글 링크": [
+    "/blog/icelandic-baking/",
+    "/blog/joy-baking-soda/"
+   ],
+   "태그 목록이 보이나": false
+  },
+  "sandwich": {
+   "제목 문구": [
+    "Viewing all blog posts by sandwich"
+   ],
+   "글(정렬해서)": [
+    "The Greatest Thing Since Sliced Bread"
+   ],
+   "글 링크": [
+    "/blog/sliced-bread/"
+   ],
+   "태그 목록이 보이나": false
+  },
+  "soda": {
+   "제목 문구": [
+    "Viewing all blog posts by soda"
+   ],
+   "글(정렬해서)": [
+    "The Joy of (Baking) Soda"
+   ],
+   "글 링크": [
+    "/blog/joy-baking-soda/"
+   ],
+   "태그 목록이 보이나": false
+  },
+  "yeast": {
+   "제목 문구": [
+    "Viewing all blog posts by yeast"
+   ],
+   "글(정렬해서)": [
+    "Bread and Circuses",
+    "The Joy of (Baking) Soda",
+    "Tracking Wild Yeast"
+   ],
+   "글 링크": [
+    "/blog/bread-circuses/",
+    "/blog/joy-baking-soda/",
+    "/blog/wild-yeast/"
+   ],
+   "태그 목록이 보이나": false
+  },
+  "목록의 첫 태그 링크 /blog/tags/baking": [
+   [
+    [
+     "/blog/tags/baking/",
+     301
+    ]
+   ],
+   200,
+   [
+    "Viewing all blog posts by baking"
+   ]
+  ]
+ }
+}

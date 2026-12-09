@@ -1,0 +1,40 @@
+{
+ "id": "5_4",
+ "keep": "검색어가 없으면 빈 결과가 나온다.",
+ "quirks": [],
+ "value": {
+  "/search/": {
+   "글": [
+    "Search results",
+    "You didn’t search for anything!"
+   ],
+   "링크": [],
+   "탭 제목": "Wagtail demo bakery"
+  },
+  "/search/?q=": {
+   "글": [
+    "Search results",
+    "You didn’t search for anything!"
+   ],
+   "링크": [],
+   "탭 제목": "Wagtail demo bakery"
+  },
+  "/search/?q=&page=2": {
+   "글": [
+    "Search results",
+    "You didn’t search for anything!"
+   ],
+   "링크": [],
+   "탭 제목": "Wagtail demo bakery"
+  },
+  "/search/?page=1": {
+   "글": [
+    "Search results",
+    "You didn’t search for anything!"
+   ],
+   "링크": [],
+   "탭 제목": "Wagtail demo bakery"
+  },
+  "기록이 늘었나": false
+ }
+}

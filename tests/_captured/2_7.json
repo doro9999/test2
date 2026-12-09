@@ -1,0 +1,44 @@
+{
+ "id": "2_7",
+ "keep": "주의: 태그 필터 화면(`get_posts`)에는 정렬 지정이 없다. 현재 순서를 먼저 기록해 두고 같게 유지한다. 임의로 바꾸지 않는다.",
+ "quirks": [
+  "정렬 지정이 없어 DB가 내는 순서가 기준이다(원본 그대로 기록) — 올린 뒤 순서가 달라지면 여기서 드러난다"
+ ],
+ "value": {
+  "baking": [
+   "The Greatest Thing Since Sliced Bread"
+  ],
+  "dessert": [
+   "Desserts with Benefits"
+  ],
+  "fermentation": [
+   "Tracking Wild Yeast",
+   "The Great Icelandic Baking Show"
+  ],
+  "fire": [
+   "Bread and Circuses"
+  ],
+  "grain": [
+   "The Great Icelandic Baking Show",
+   "The Joy of (Baking) Soda"
+  ],
+  "sandwich": [
+   "The Greatest Thing Since Sliced Bread"
+  ],
+  "soda": [
+   "The Joy of (Baking) Soda"
+  ],
+  "yeast": [
+   "Tracking Wild Yeast",
+   "Bread and Circuses",
+   "The Joy of (Baking) Soda"
+  ],
+  "yeast + 글 2개 더함": [
+   "Tracking Wild Yeast",
+   "Bread and Circuses",
+   "The Joy of (Baking) Soda",
+   "Late dated first made",
+   "Early dated second made"
+  ]
+ }
+}

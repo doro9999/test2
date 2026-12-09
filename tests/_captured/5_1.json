@@ -1,0 +1,30 @@
+{
+ "id": "5_1",
+ "keep": "헤더 검색창에서 `/search?q=…`로 간다.",
+ "quirks": [],
+ "value": {
+  "검색창": {
+   "action": "/search",
+   "method": "get",
+   "입력 칸": {
+    "name": "q",
+    "type": "text",
+    "placeholder": "Search the site",
+    "aria-label": "Search the site"
+   }
+  },
+  "/search?q=london 이동": [
+   [
+    [
+     "/search/?q=london",
+     301
+    ]
+   ],
+   200,
+   [
+    "Search results",
+    "No results found"
+   ]
+  ]
+ }
+}

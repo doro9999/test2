@@ -1,0 +1,29 @@
+{
+ "id": "5_6",
+ "keep": "비공개(`live`가 아닌) 페이지는 결과에 나오지 않는다.",
+ "quirks": [],
+ "value": {
+  "공개 상태": {
+   "yeast": [
+    "Blog post: Tracking Wild Yeast"
+   ],
+   "reykjavik": [
+    "Location: Reykjavik"
+   ],
+   "anpan": [
+    "Bread Anpan"
+   ]
+  },
+  "블로그 글 · 매장 · 빵 하나씩 비공개로": {
+   "yeast": [
+    "No results found"
+   ],
+   "reykjavik": [
+    "No results found"
+   ],
+   "anpan": [
+    "No results found"
+   ]
+  }
+ }
+}

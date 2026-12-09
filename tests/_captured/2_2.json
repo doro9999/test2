@@ -1,0 +1,79 @@
+{
+ "id": "2_2",
+ "keep": "목록 위에 태그 목록(`get_child_tags`)이 나온다.",
+ "quirks": [],
+ "value": {
+  "예제 데이터": [
+   [
+    "baking",
+    "/blog/tags/baking"
+   ],
+   [
+    "dessert",
+    "/blog/tags/dessert"
+   ],
+   [
+    "fermentation",
+    "/blog/tags/fermentation"
+   ],
+   [
+    "fire",
+    "/blog/tags/fire"
+   ],
+   [
+    "grain",
+    "/blog/tags/grain"
+   ],
+   [
+    "sandwich",
+    "/blog/tags/sandwich"
+   ],
+   [
+    "soda",
+    "/blog/tags/soda"
+   ],
+   [
+    "yeast",
+    "/blog/tags/yeast"
+   ]
+  ],
+  "안 붙은 태그 · 새 태그를 더한 뒤": [
+   [
+    "Apple",
+    "/blog/tags/apple"
+   ],
+   [
+    "baking",
+    "/blog/tags/baking"
+   ],
+   [
+    "dessert",
+    "/blog/tags/dessert"
+   ],
+   [
+    "fermentation",
+    "/blog/tags/fermentation"
+   ],
+   [
+    "fire",
+    "/blog/tags/fire"
+   ],
+   [
+    "grain",
+    "/blog/tags/grain"
+   ],
+   [
+    "sandwich",
+    "/blog/tags/sandwich"
+   ],
+   [
+    "soda",
+    "/blog/tags/soda"
+   ],
+   [
+    "yeast",
+    "/blog/tags/yeast"
+   ]
+  ]
+ }
+}

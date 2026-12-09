@@ -1,0 +1,128 @@
+{
+ "id": "2_1",
+ "keep": "블로그 목록은 `-date_published`(최신순)로 정렬된다. 업그레이드 전후 글 순서가 같아야 한다.",
+ "quirks": [
+  "목록과 태그 화면의 게시일 표기가 다르다(목록 \"March 21, 2019\" · 태그 화면 \"Jan. 12, 2019\") — 원본 그대로"
+ ],
+ "value": {
+  "예제 데이터": {
+   "글 순서": [
+    "The Great Icelandic Baking Show",
+    "Desserts with Benefits",
+    "Bread and Circuses",
+    "The Joy of (Baking) Soda",
+    "The Greatest Thing Since Sliced Bread",
+    "Tracking Wild Yeast"
+   ],
+   "글": [
+    "Blog",
+    "Welcome to our blog",
+    "baking",
+    "dessert",
+    "fermentation",
+    "fire",
+    "grain",
+    "sandwich",
+    "soda",
+    "yeast",
+    "The Great Icelandic Baking Show",
+    "Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through …",
+    "March 21, 2019 by Lightnin' Hopkins",
+    "Desserts with Benefits",
+    "A Boston cream pie is a yellow butter cake that is filled with custard or …",
+    "Feb. 24, 2019 by Olivia Ava",
+    "Bread and Circuses",
+    "Baking is a method of cooking food that uses prolonged dry heat, normally in an …",
+    "Feb. 14, 2019 by Olivia Ava",
+    "The Joy of (Baking) Soda",
+    "During the early years of European settlement of the Americas, settlers and some groups of …",
+    "Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson",
+    "The Greatest Thing Since Sliced Bread",
+    "Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to …",
+    "Feb. 2, 2019 by Roberta Johnson, Lightnin' Hopkins",
+    "Tracking Wild Yeast",
+    "Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal …",
+    "Jan. 12, 2019 by Roberta Johnson"
+   ],
+   "링크": [
+    [
+     "baking",
+     "/blog/tags/baking"
+    ],
+    [
+     "dessert",
+     "/blog/tags/dessert"
+    ],
+    [
+     "fermentation",
+     "/blog/tags/fermentation"
+    ],
+    [
+     "fire",
+     "/blog/tags/fire"
+    ],
+    [
+     "grain",
+     "/blog/tags/grain"
+    ],
+    [
+     "sandwich",
+     "/blog/tags/sandwich"
+    ],
+    [
+     "soda",
+     "/blog/tags/soda"
+    ],
+    [
+     "yeast",
+     "/blog/tags/yeast"
+    ],
+    [
+     "The Great Icelandic Baking Show Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through … March 21, 2019 by Lightnin' Hopkins",
+     "/blog/icelandic-baking/"
+    ],
+    [
+     "Desserts with Benefits A Boston cream pie is a yellow butter cake that is filled with custard or … Feb. 24, 2019 by Olivia Ava",
+     "/blog/desserts-benefits/"
+    ],
+    [
+     "Bread and Circuses Baking is a method of cooking food that uses prolonged dry heat, normally in an … Feb. 14, 2019 by Olivia Ava",
+     "/blog/bread-circuses/"
+    ],
+    [
+     "The Joy of (Baking) Soda During the early years of European settlement of the Americas, settlers and some groups of … Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson",
+     "/blog/joy-baking-soda/"
+    ],
+    [
+     "The Greatest Thing Since Sliced Bread Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to … Feb. 2, 2019 by Roberta Johnson, Lightnin' Hopkins",
+     "/blog/sliced-bread/"
+    ],
+    [
+     "Tracking Wild Yeast Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal … Jan. 12, 2019 by Roberta Johnson",
+     "/blog/wild-yeast/"
+    ]
+   ]
+  },
+  "옛 글 · 새 글을 더한 뒤 순서": [
+   "Aaa newest",
+   "The Great Icelandic Baking Show",
+   "Desserts with Benefits",
+   "Bread and Circuses",
+   "The Joy of (Baking) Soda",
+   "The Greatest Thing Since Sliced Bread",
+   "Tracking Wild Yeast",
+   "Zzz oldest"
+  ],
+  "게시일 없는 글을 더한 뒤 순서": [
+   "Aaa newest",
+   "The Great Icelandic Baking Show",
+   "Desserts with Benefits",
+   "Bread and Circuses",
+   "The Joy of (Baking) Soda",
+   "The Greatest Thing Since Sliced Bread",
+   "Tracking Wild Yeast",
+   "Zzz oldest",
+   "No date post"
+  ]
+ }
+}

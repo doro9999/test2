@@ -1,0 +1,39 @@
+{
+ "id": "1_7",
+ "keep": "존재하지 않는 주소는 404 화면, 서버 오류는 500 화면이 뜬다.",
+ "quirks": [],
+ "value": {
+  "/no-such-page/": [
+   404,
+   "Wagtail demo bakery",
+   [
+    "Page not found",
+    "Sorry, this page could not be found."
+   ]
+  ],
+  "/breads/no-such/": [
+   404,
+   "Wagtail demo bakery",
+   [
+    "Page not found",
+    "Sorry, this page could not be found."
+   ]
+  ],
+  "/blog/tags/x/y/z/": [
+   404,
+   "Wagtail demo bakery",
+   [
+    "Page not found",
+    "Sorry, this page could not be found."
+   ]
+  ],
+  "서버 오류 화면": [
+   500,
+   "Internal server error",
+   [
+    "Internal server error",
+    "Sorry, there seems to be an error. Please try again soon."
+   ]
+  ]
+ }
+}

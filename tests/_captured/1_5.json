@@ -1,0 +1,71 @@
+{
+ "id": "1_5",
+ "keep": "메뉴로 모든 화면에 갈 수 있다: 홈, 블로그, 빵, 매장, 문의, 일반 페이지, 갤러리.",
+ "quirks": [],
+ "value": {
+  "메뉴 링크": [
+   [
+    "Breads",
+    "/breads/"
+   ],
+   [
+    "Locations",
+    "/locations/"
+   ],
+   [
+    "Blog",
+    "/blog/"
+   ],
+   [
+    "Gallery",
+    "/gallery/"
+   ],
+   [
+    "Contact Us",
+    "/contact-us/"
+   ],
+   [
+    "About",
+    "/about/"
+   ]
+  ],
+  "눌러서 간 화면": {
+   "/breads/": [
+    200,
+    "Wagtail demo bakery Breads",
+    "Breads"
+   ],
+   "/locations/": [
+    200,
+    "Wagtail demo bakery Locations",
+    "Locations"
+   ],
+   "/blog/": [
+    200,
+    "Wagtail demo bakery Wagtail Bakeries Blog",
+    "Blog"
+   ],
+   "/gallery/": [
+    200,
+    "Wagtail demo bakery Gallery",
+    "Gallery"
+   ],
+   "/contact-us/": [
+    200,
+    "Wagtail demo bakery Contact Us",
+    "Contact Us"
+   ],
+   "/about/": [
+    200,
+    "Wagtail demo bakery About",
+    "About"
+   ],
+   "/": [
+    200,
+    "Wagtail demo bakery Home",
+    "Welcome to the Wagtail Bakery!"
+   ]
+  },
+  "메뉴로 못 가는 화면": []
+ }
+}

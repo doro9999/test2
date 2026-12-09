@@ -1,0 +1,109 @@
+{
+ "id": "4_4",
+ "keep": "주의: `is_open`은 `datetime.now()`(시간대 없는 시각)와 요일 약어 `strftime('%a').upper()`에 의존한다. Django 6의 시간대 처리와 로케일이 바뀌어도 판정이 같아야 한다. 정해진 시각 몇 개로 영업 중 · 영업 종료를 모두 확인한다.",
+ "quirks": [
+  "[원본 버그] 요일을 strftime(\"%a\").upper()로 만들어 화요일 \"TUE\" · 목요일 \"THU\" 가 되는데, 저장된 값은 \"TUES\" · \"THUR\" 이라 화 · 목에는 언제나 영업 종료다",
+  "[원본 버그] 「Closed?」 체크는 판정에 쓰이지 않고 시각만 본다"
+ ],
+ "value": {
+  "Akranes /locations/akranes/": {
+   "월 07:59": false,
+   "월 08:00": false,
+   "월 12:00": true,
+   "월 18:00": true,
+   "월 18:01": false,
+   "월 22:30": false,
+   "화 12:00": false,
+   "수 06:00": true,
+   "수 12:00": true,
+   "목 12:00": false,
+   "금 12:00": true,
+   "토 10:00": true,
+   "일 12:00": false
+  },
+  "Höfn /locations/hofn/": {
+   "월 07:59": false,
+   "월 08:00": false,
+   "월 12:00": true,
+   "월 18:00": true,
+   "월 18:01": false,
+   "월 22:30": false,
+   "화 12:00": false,
+   "수 06:00": true,
+   "수 12:00": true,
+   "목 12:00": false,
+   "금 12:00": true,
+   "토 10:00": true,
+   "일 12:00": false
+  },
+  "Vik /locations/london/": {
+   "월 07:59": true,
+   "월 08:00": true,
+   "월 12:00": true,
+   "월 18:00": true,
+   "월 18:01": true,
+   "월 22:30": false,
+   "화 12:00": false,
+   "수 06:00": false,
+   "수 12:00": true,
+   "목 12:00": false,
+   "금 12:00": false,
+   "토 10:00": true,
+   "일 12:00": true
+  },
+  "Hof /locations/new-york/": {
+   "월 07:59": false,
+   "월 08:00": true,
+   "월 12:00": true,
+   "월 18:00": true,
+   "월 18:01": false,
+   "월 22:30": false,
+   "화 12:00": false,
+   "수 06:00": false,
+   "수 12:00": true,
+   "목 12:00": false,
+   "금 12:00": true,
+   "토 10:00": false,
+   "일 12:00": false
+  },
+  "Reykjavik /locations/reykjavik/": {
+   "월 07:59": false,
+   "월 08:00": false,
+   "월 12:00": true,
+   "월 18:00": true,
+   "월 18:01": false,
+   "월 22:30": false,
+   "화 12:00": false,
+   "수 06:00": true,
+   "수 12:00": true,
+   "목 12:00": false,
+   "금 12:00": true,
+   "토 10:00": true,
+   "일 12:00": false
+  },
+  "Selfoss /locations/wellington/": {
+   "월 07:59": false,
+   "월 08:00": true,
+   "월 12:00": true,
+   "월 18:00": true,
+   "월 18:01": false,
+   "월 22:30": false,
+   "화 12:00": false,
+   "수 06:00": false,
+   "수 12:00": true,
+   "목 12:00": false,
+   "금 12:00": true,
+   "토 10:00": true,
+   "일 12:00": false
+  },
+  "저장된 요일 값": [
+   "FRI",
+   "MON",
+   "SAT",
+   "SUN",
+   "THUR",
+   "TUES",
+   "WED"
+  ]
+ }
+}

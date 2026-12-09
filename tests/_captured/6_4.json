@@ -1,0 +1,41 @@
+{
+ "id": "6_4",
+ "keep": "제출 내용이 저장된다 (관리자의 폼 제출 목록).",
+ "quirks": [],
+ "value": {
+  "제출 전(예제 데이터)": [
+   [
+    69,
+    {
+     "purpose": "Feedback",
+     "subject": "What's up?",
+     "body": "Love what you guys are doing with the site so far.",
+     "your_name": "Scot Hacker",
+     "your_email": "shacker@birdhouse.org"
+    }
+   ]
+  ],
+  "제출 후": [
+   [
+    69,
+    {
+     "purpose": "Feedback",
+     "subject": "What's up?",
+     "body": "Love what you guys are doing with the site so far.",
+     "your_name": "Scot Hacker",
+     "your_email": "shacker@birdhouse.org"
+    }
+   ],
+   [
+    69,
+    {
+     "subject": "Hello there",
+     "your_name": "Test Person",
+     "your_email": "test@example.com",
+     "purpose": "Comment",
+     "body": "Some body text\nsecond line"
+    }
+   ]
+  ]
+ }
+}

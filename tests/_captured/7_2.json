@@ -1,0 +1,39 @@
+{
+ "id": "7_2",
+ "keep": "`total_count`와 항목 수가 같다.",
+ "quirks": [],
+ "value": {
+  "(없음)": [
+   30,
+   20
+  ],
+  "?limit=20": [
+   30,
+   20
+  ],
+  "?limit=5": [
+   30,
+   5
+  ],
+  "?type=breads.BreadPage&limit=20": [
+   11,
+   11
+  ],
+  "?type=blog.BlogPage": [
+   6,
+   6
+  ],
+  "?type=locations.LocationPage&limit=20": [
+   6,
+   6
+  ],
+  "?offset=20&limit=20": [
+   30,
+   10
+  ],
+  "?search=bread&limit=20": [
+   6,
+   6
+  ]
+ }
+}

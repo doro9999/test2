@@ -1,0 +1,54 @@
+{
+ "id": "1_1",
+ "keep": "로고(`/`)를 누르면 홈으로 간다.",
+ "quirks": [],
+ "value": {
+  "/": [
+   [
+    "The Wagtail Bakery",
+    "/"
+   ]
+  ],
+  "/blog/": [
+   [
+    "The Wagtail Bakery",
+    "/"
+   ]
+  ],
+  "/breads/": [
+   [
+    "The Wagtail Bakery",
+    "/"
+   ]
+  ],
+  "/locations/": [
+   [
+    "The Wagtail Bakery",
+    "/"
+   ]
+  ],
+  "/contact-us/": [
+   [
+    "The Wagtail Bakery",
+    "/"
+   ]
+  ],
+  "/about/": [
+   [
+    "The Wagtail Bakery",
+    "/"
+   ]
+  ],
+  "/gallery/": [
+   [
+    "The Wagtail Bakery",
+    "/"
+   ]
+  ],
+  "홈 탭 제목": "Wagtail demo bakery Home",
+  "홈 첫 글": [
+   "Welcome to the Wagtail Bakery!",
+   "A sample site designed to demonstrate the capabilities of the Wagtail Content Management System."
+  ]
+ }
+}

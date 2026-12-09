@@ -1,0 +1,30 @@
+{
+ "id": "6_5",
+ "keep": "이메일 발송 설정이 있으면 메일도 나간다.",
+ "quirks": [],
+ "value": {
+  "설정": {
+   "받는 주소": "us@example.com",
+   "보내는 주소": "you@example.com",
+   "제목": "Contact message from Wagtail Demo site"
+  },
+  "나간 메일": [
+   {
+    "제목": "Contact message from Wagtail Demo site",
+    "보낸이": "you@example.com",
+    "받는이": [
+     "us@example.com"
+    ],
+    "본문 줄": [
+     "Subject: Hello there",
+     "Your Name: Test Person",
+     "Your Email: test@example.com",
+     "Purpose: Comment",
+     "Body: Some body text",
+     "second line"
+    ]
+   }
+  ],
+  "받는 주소를 비운 뒤": 0
+ }
+}

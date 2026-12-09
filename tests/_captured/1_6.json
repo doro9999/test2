@@ -1,0 +1,224 @@
+{
+ "id": "1_6",
+ "keep": "브레드크럼과 푸터 문구가 나온다 (`breadcrumbs`, `get_footer_text`).",
+ "quirks": [],
+ "value": {
+  "/": {
+   "브레드크럼 글": [],
+   "브레드크럼 링크": [],
+   "푸터 글": [
+    "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+    "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+   ],
+   "푸터 링크": [
+    [
+     "",
+     "https://github.com/wagtail/wagtail"
+    ],
+    [
+     "",
+     "https://twitter.com/wagtailcms"
+    ],
+    [
+     "",
+     "https://wagtail.org/"
+    ]
+   ]
+  },
+  "/breads/": {
+   "브레드크럼 글": [
+    "Home",
+    "Breads"
+   ],
+   "브레드크럼 링크": [
+    [
+     "Home",
+     "/"
+    ]
+   ],
+   "푸터 글": [
+    "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+    "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+   ],
+   "푸터 링크": [
+    [
+     "",
+     "https://github.com/wagtail/wagtail"
+    ],
+    [
+     "",
+     "https://twitter.com/wagtailcms"
+    ],
+    [
+     "",
+     "https://wagtail.org/"
+    ]
+   ]
+  },
+  "/breads/anpan/": {
+   "브레드크럼 글": [
+    "Home",
+    "Breads",
+    "Anpan"
+   ],
+   "브레드크럼 링크": [
+    [
+     "Home",
+     "/"
+    ],
+    [
+     "Breads",
+     "/breads/"
+    ]
+   ],
+   "푸터 글": [
+    "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+    "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+   ],
+   "푸터 링크": [
+    [
+     "",
+     "https://github.com/wagtail/wagtail"
+    ],
+    [
+     "",
+     "https://twitter.com/wagtailcms"
+    ],
+    [
+     "",
+     "https://wagtail.org/"
+    ]
+   ]
+  },
+  "/blog/wild-yeast/": {
+   "브레드크럼 글": [
+    "Home",
+    "Blog",
+    "Tracking Wild Yeast"
+   ],
+   "브레드크럼 링크": [
+    [
+     "Home",
+     "/"
+    ],
+    [
+     "Blog",
+     "/blog/"
+    ]
+   ],
+   "푸터 글": [
+    "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+    "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+   ],
+   "푸터 링크": [
+    [
+     "",
+     "https://github.com/wagtail/wagtail"
+    ],
+    [
+     "",
+     "https://twitter.com/wagtailcms"
+    ],
+    [
+     "",
+     "https://wagtail.org/"
+    ]
+   ]
+  },
+  "/locations/london/": {
+   "브레드크럼 글": [
+    "Home",
+    "Locations",
+    "Vik"
+   ],
+   "브레드크럼 링크": [
+    [
+     "Home",
+     "/"
+    ],
+    [
+     "Locations",
+     "/locations/"
+    ]
+   ],
+   "푸터 글": [
+    "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+    "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+   ],
+   "푸터 링크": [
+    [
+     "",
+     "https://github.com/wagtail/wagtail"
+    ],
+    [
+     "",
+     "https://twitter.com/wagtailcms"
+    ],
+    [
+     "",
+     "https://wagtail.org/"
+    ]
+   ]
+  },
+  "/contact-us/": {
+   "브레드크럼 글": [
+    "Home",
+    "Contact Us"
+   ],
+   "브레드크럼 링크": [
+    [
+     "Home",
+     "/"
+    ]
+   ],
+   "푸터 글": [
+    "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+    "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+   ],
+   "푸터 링크": [
+    [
+     "",
+     "https://github.com/wagtail/wagtail"
+    ],
+    [
+     "",
+     "https://twitter.com/wagtailcms"
+    ],
+    [
+     "",
+     "https://wagtail.org/"
+    ]
+   ]
+  },
+  "/about/": {
+   "브레드크럼 글": [
+    "Home",
+    "About"
+   ],
+   "브레드크럼 링크": [
+    [
+     "Home",
+     "/"
+    ]
+   ],
+   "푸터 글": [
+    "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+    "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+   ],
+   "푸터 링크": [
+    [
+     "",
+     "https://github.com/wagtail/wagtail"
+    ],
+    [
+     "",
+     "https://twitter.com/wagtailcms"
+    ],
+    [
+     "",
+     "https://wagtail.org/"
+    ]
+   ]
+  }
+ }
+}

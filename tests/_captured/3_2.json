@@ -1,0 +1,75 @@
+{
+ "id": "3_2",
+ "keep": "빵 목록과 빵 상세 모두 빵마다 원산지(Origin)와 종류(Type)가 보인다.",
+ "quirks": [],
+ "value": {
+  "목록(첫 화면)": [
+   "Origin Afghanistan",
+   "Type Flatbread",
+   "Origin Scandinavia",
+   "Type Rye bread",
+   "Origin India Pakistan",
+   "Type Unleavened Flatbread",
+   "Origin Libya",
+   "Type Unleavened bread",
+   "Origin Jamaica",
+   "Type Flatbread",
+   "Origin France",
+   "Type Yeast bread",
+   "Origin Polish/Ashkenazi Jewish",
+   "Type Yeast bread",
+   "Origin South America (Northern)",
+   "Type Cornbread",
+   "Origin India (Kerala) Sri Lanka",
+   "Type Varies widely",
+   "Origin Japan",
+   "Type Sweet bun",
+   "Origin United States (New England)",
+   "Type Yeast bread"
+  ],
+  "/breads/anadama-bread/": [
+   "Origin",
+   "Type"
+  ],
+  "/breads/anpan/": [
+   "Origin",
+   "Type"
+  ],
+  "/breads/appam-hoppers/": [
+   "Origin",
+   "Type"
+  ],
+  "/breads/arepa/": [
+   "Origin",
+   "Type"
+  ],
+  "/breads/bagel/": [
+   "Origin",
+   "Type"
+  ],
+  "/breads/baguette-french-stick-french-bread/": [
+   "Origin",
+   "Type"
+  ],
+  "/breads/bammy/": [
+   "Origin",
+   "Type"
+  ],
+  "/breads/bazin/": [
+   "Origin",
+   "Type"
+  ],
+  "/breads/bhakri/": [
+   "Origin",
+   "Type"
+  ],
+  "/breads/black-bread/": [
+   "Origin",
+   "Type"
+  ],
+  "/breads/bolani/": [
+   "Origin",
+   "Type"
+  ]
+ }
+}

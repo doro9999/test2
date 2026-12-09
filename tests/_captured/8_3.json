@@ -1,0 +1,683 @@
+{
+ "id": "8_3",
+ "keep": "블로그 태그, 저자(People), 빵 원산지 · 종류 · 재료, 매장 영업시간, 푸터 문구가 그대로다.",
+ "quirks": [],
+ "value": {
+  "태그": [
+   [
+    "baking",
+    "baking"
+   ],
+   [
+    "bike",
+    "bike"
+   ],
+   [
+    "dessert",
+    "dessert"
+   ],
+   [
+    "economics",
+    "economics"
+   ],
+   [
+    "europe",
+    "europe"
+   ],
+   [
+    "fermentation",
+    "fermentation"
+   ],
+   [
+    "fire",
+    "fire"
+   ],
+   [
+    "grain",
+    "grain"
+   ],
+   [
+    "pie",
+    "pie"
+   ],
+   [
+    "pineapple",
+    "pineapple"
+   ],
+   [
+    "sandwich",
+    "sandwich"
+   ],
+   [
+    "soda",
+    "soda"
+   ],
+   [
+    "yeast",
+    "yeast"
+   ]
+  ],
+  "글-태그": [
+   [
+    "bread-circuses",
+    "fire"
+   ],
+   [
+    "bread-circuses",
+    "yeast"
+   ],
+   [
+    "desserts-benefits",
+    "dessert"
+   ],
+   [
+    "icelandic-baking",
+    "fermentation"
+   ],
+   [
+    "icelandic-baking",
+    "grain"
+   ],
+   [
+    "joy-baking-soda",
+    "grain"
+   ],
+   [
+    "joy-baking-soda",
+    "soda"
+   ],
+   [
+    "joy-baking-soda",
+    "yeast"
+   ],
+   [
+    "sliced-bread",
+    "baking"
+   ],
+   [
+    "sliced-bread",
+    "sandwich"
+   ],
+   [
+    "wild-yeast",
+    "fermentation"
+   ],
+   [
+    "wild-yeast",
+    "yeast"
+   ]
+  ],
+  "저자": [
+   [
+    "Lightnin'",
+    "Hopkins",
+    "Designer"
+   ],
+   [
+    "Muddy",
+    "Waters",
+    "Assistant Editor"
+   ],
+   [
+    "Olivia",
+    "Ava",
+    "Director"
+   ],
+   [
+    "Roberta",
+    "Johnson",
+    "Editorial Manager"
+   ]
+  ],
+  "글-저자": [
+   [
+    "bread-circuses",
+    "Olivia Ava"
+   ],
+   [
+    "desserts-benefits",
+    "Olivia Ava"
+   ],
+   [
+    "icelandic-baking",
+    "Lightnin' Hopkins"
+   ],
+   [
+    "joy-baking-soda",
+    "Lightnin' Hopkins"
+   ],
+   [
+    "joy-baking-soda",
+    "Roberta Johnson"
+   ],
+   [
+    "sliced-bread",
+    "Lightnin' Hopkins"
+   ],
+   [
+    "sliced-bread",
+    "Roberta Johnson"
+   ],
+   [
+    "wild-yeast",
+    "Roberta Johnson"
+   ]
+  ],
+  "원산지": [
+   "Afghanistan",
+   "China",
+   "China (Northwestern Yunnan, Naxi people)",
+   "Egypt",
+   "France",
+   "India\nPakistan",
+   "India (Kerala)\nSri Lanka",
+   "Iran\nAfghanistan (northwestern)",
+   "Ireland",
+   "Italy",
+   "Jamaica",
+   "Japan",
+   "Libya",
+   "North America",
+   "Poland",
+   "Polish/Ashkenazi Jewish",
+   "Portugal (Madeira)",
+   "Scandinavia",
+   "Slovenia",
+   "South America (Northern)",
+   "Tibet (Central)",
+   "Turkey",
+   "United Kingdom (Scotland)",
+   "United Kingdom (Wales)",
+   "United States (New England)"
+  ],
+  "종류": [
+   "Buckwheat bread",
+   "Bun",
+   "Cornbread",
+   "Flatbread",
+   "Fruit bread",
+   "Pancake",
+   "Quick or yeast bread",
+   "Rye bread",
+   "Sweet bread",
+   "Sweet bun",
+   "Unleavened Flatbread",
+   "Unleavened bread",
+   "Varies widely",
+   "Various thick, round breads",
+   "Waffle",
+   "Yeast bread",
+   "Yeast bread or unleavened",
+   "asdf"
+  ],
+  "재료": [
+   "Cinnamon",
+   "Flour",
+   "Salt",
+   "Water",
+   "Yeast"
+  ],
+  "빵-원산지·종류·재료": [
+   [
+    "anadama-bread",
+    "United States (New England)",
+    "Yeast bread",
+    []
+   ],
+   [
+    "anpan",
+    "Japan",
+    "Sweet bun",
+    []
+   ],
+   [
+    "appam-hoppers",
+    "India (Kerala)\nSri Lanka",
+    "Varies widely",
+    []
+   ],
+   [
+    "arepa",
+    "South America (Northern)",
+    "Cornbread",
+    []
+   ],
+   [
+    "bagel",
+    "Polish/Ashkenazi Jewish",
+    "Yeast bread",
+    []
+   ],
+   [
+    "baguette-french-stick-french-bread",
+    "France",
+    "Yeast bread",
+    []
+   ],
+   [
+    "bammy",
+    "Jamaica",
+    "Flatbread",
+    []
+   ],
+   [
+    "bazin",
+    "Libya",
+    "Unleavened bread",
+    []
+   ],
+   [
+    "bhakri",
+    "India\nPakistan",
+    "Unleavened Flatbread",
+    []
+   ],
+   [
+    "black-bread",
+    "Scandinavia",
+    "Rye bread",
+    []
+   ],
+   [
+    "bolani",
+    "Afghanistan",
+    "Flatbread",
+    []
+   ]
+  ],
+  "영업시간": [
+   [
+    "akranes",
+    0,
+    "MON",
+    "09:00:00",
+    "18:00:00",
+    false
+   ],
+   [
+    "akranes",
+    1,
+    "TUES",
+    "09:00:00",
+    "20:00:00",
+    false
+   ],
+   [
+    "akranes",
+    2,
+    "WED",
+    "06:00:00",
+    "18:00:00",
+    false
+   ],
+   [
+    "akranes",
+    3,
+    "THUR",
+    "09:00:00",
+    "22:00:00",
+    false
+   ],
+   [
+    "akranes",
+    4,
+    "FRI",
+    "09:00:00",
+    "18:00:00",
+    false
+   ],
+   [
+    "akranes",
+    5,
+    "SAT",
+    "09:00:00",
+    "13:00:00",
+    false
+   ],
+   [
+    "akranes",
+    6,
+    "SUN",
+    "None",
+    "None",
+    true
+   ],
+   [
+    "hofn",
+    0,
+    "MON",
+    "09:00:00",
+    "18:00:00",
+    false
+   ],
+   [
+    "hofn",
+    1,
+    "TUES",
+    "09:00:00",
+    "20:00:00",
+    false
+   ],
+   [
+    "hofn",
+    2,
+    "WED",
+    "06:00:00",
+    "18:00:00",
+    false
+   ],
+   [
+    "hofn",
+    3,
+    "THUR",
+    "09:00:00",
+    "22:00:00",
+    false
+   ],
+   [
+    "hofn",
+    4,
+    "FRI",
+    "09:00:00",
+    "18:00:00",
+    false
+   ],
+   [
+    "hofn",
+    5,
+    "SAT",
+    "09:00:00",
+    "13:00:00",
+    false
+   ],
+   [
+    "hofn",
+    6,
+    "SUN",
+    "None",
+    "None",
+    true
+   ],
+   [
+    "london",
+    0,
+    "MON",
+    "06:00:00",
+    "20:00:00",
+    false
+   ],
+   [
+    "london",
+    1,
+    "TUES",
+    "05:00:00",
+    "21:00:00",
+    false
+   ],
+   [
+    "london",
+    2,
+    "WED",
+    "08:00:00",
+    "18:00:00",
+    false
+   ],
+   [
+    "london",
+    3,
+    "THUR",
+    "07:00:00",
+    "19:00:00",
+    false
+   ],
+   [
+    "london",
+    4,
+    "FRI",
+    "None",
+    "None",
+    true
+   ],
+   [
+    "london",
+    5,
+    "SAT",
+    "07:00:00",
+    "19:00:00",
+    false
+   ],
+   [
+    "london",
+    6,
+    "SUN",
+    "09:00:00",
+    "12:00:00",
+    false
+   ],
+   [
+    "new-york",
+    0,
+    "MON",
+    "08:00:00",
+    "18:00:00",
+    false
+   ],
+   [
+    "new-york",
+    1,
+    "TUES",
+    "08:00:00",
+    "20:00:00",
+    false
+   ],
+   [
+    "new-york",
+    2,
+    "WED",
+    "08:00:00",
+    "20:00:00",
+    false
+   ],
+   [
+    "new-york",
+    3,
+    "THUR",
+    "08:00:00",
+    "17:00:00",
+    false
+   ],
+   [
+    "new-york",
+    4,
+    "FRI",
+    "08:00:00",
+    "17:00:00",
+    false
+   ],
+   [
+    "new-york",
+    5,
+    "SAT",
+    "None",
+    "None",
+    true
+   ],
+   [
+    "new-york",
+    6,
+    "SUN",
+    "None",
+    "None",
+    true
+   ],
+   [
+    "reykjavik",
+    0,
+    "MON",
+    "09:00:00",
+    "18:00:00",
+    false
+   ],
+   [
+    "reykjavik",
+    1,
+    "TUES",
+    "09:00:00",
+    "20:00:00",
+    false
+   ],
+   [
+    "reykjavik",
+    2,
+    "WED",
+    "06:00:00",
+    "18:00:00",
+    false
+   ],
+   [
+    "reykjavik",
+    3,
+    "THUR",
+    "09:00:00",
+    "22:00:00",
+    false
+   ],
+   [
+    "reykjavik",
+    4,
+    "FRI",
+    "09:00:00",
+    "18:00:00",
+    false
+   ],
+   [
+    "reykjavik",
+    5,
+    "SAT",
+    "09:00:00",
+    "13:00:00",
+    false
+   ],
+   [
+    "reykjavik",
+    6,
+    "SUN",
+    "None",
+    "None",
+    true
+   ],
+   [
+    "wellington",
+    0,
+    "MON",
+    "08:00:00",
+    "18:00:00",
+    false
+   ],
+   [
+    "wellington",
+    1,
+    "TUES",
+    "None",
+    "None",
+    true
+   ],
+   [
+    "wellington",
+    2,
+    "WED",
+    "09:00:00",
+    "18:00:00",
+    false
+   ],
+   [
+    "wellington",
+    3,
+    "THUR",
+    "09:00:00",
+    "18:00:00",
+    false
+   ],
+   [
+    "wellington",
+    4,
+    "FRI",
+    "09:00:00",
+    "18:00:00",
+    false
+   ],
+   [
+    "wellington",
+    5,
+    "SAT",
+    "07:00:00",
+    "13:00:00",
+    false
+   ],
+   [
+    "wellington",
+    6,
+    "SUN",
+    "None",
+    "None",
+    true
+   ]
+  ],
+  "푸터 문구": [
+   "<p>Copyright <b>The Wagtail Bakery</b>, 2019. All rights reserved.<br/><i>\"If you read a lot you're well read / If you eat a lot you're well bread.\"</i></p>"
+  ],
+  "문의 칸": [
+   [
+    "Body",
+    "multiline",
+    true,
+    "",
+    4
+   ],
+   [
+    "Purpose",
+    "dropdown",
+    true,
+    "Comment, Question, Feedback",
+    3
+   ],
+   [
+    "Subject",
+    "singleline",
+    true,
+    "",
+    0
+   ],
+   [
+    "Your Email",
+    "email",
+    true,
+    "",
+    2
+   ],
+   [
+    "Your Name",
+    "singleline",
+    true,
+    "",
+    1
+   ]
+  ],
+  "문의 제출": [
+   [
+    69,
+    "{\"purpose\": \"Feedback\", \"subject\": \"What's up?\", \"body\": \"Love what you guys are doing with the site so far.\", \"your_name\": \"Scot Hacker\", \"your_email\": \"shacker@birdhouse.org\"}"
+   ]
+  ],
+  "홈 구성": [
+   [
+    "A sample site designed to demonstrate the capabilities of the Wagtail Content Management System.",
+    "Learn more about Wagtail",
+    "Our most excellent bread",
+    "Breads",
+    "Locations",
+    "Blog"
+   ]
+  ]
+ }
+}

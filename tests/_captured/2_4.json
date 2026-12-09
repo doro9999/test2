@@ -1,0 +1,52 @@
+{
+ "id": "2_4",
+ "keep": "없는 태그 주소는 안내 메시지(\"There are no blog posts tagged with …\")와 함께 블로그 목록으로 리다이렉트된다.",
+ "quirks": [],
+ "value": {
+  "/blog/tags/nope/": {
+   "이동": [
+    [
+     "/blog/",
+     302
+    ]
+   ],
+   "최종 상태": 200,
+   "안내 글": [
+    "There are no blog posts tagged with \"nope\""
+   ],
+   "목록으로 왔나": [
+    "Blog"
+   ]
+  },
+  "/blog/tags/Yeast/": {
+   "이동": [
+    [
+     "/blog/",
+     302
+    ]
+   ],
+   "최종 상태": 200,
+   "안내 글": [
+    "There are no blog posts tagged with \"Yeast\""
+   ],
+   "목록으로 왔나": [
+    "Blog"
+   ]
+  },
+  "/blog/tags/%EA%B0%80/": {
+   "이동": [
+    [
+     "/blog/",
+     302
+    ]
+   ],
+   "최종 상태": 200,
+   "안내 글": [
+    "There are no blog posts tagged with \"가\""
+   ],
+   "목록으로 왔나": [
+    "Blog"
+   ]
+  }
+ }
+}
